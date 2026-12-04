@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application
+        android:networkSecurityConfig="@xml/nammasafe_debug_network"
+        tools:replace="android:networkSecurityConfig">
+        <activity android:name=".MainActivity" android:theme="@style/AppTheme.NoActionBarDebugLaunch"
+            tools:replace="android:theme" />
+    </application>
+</manifest>

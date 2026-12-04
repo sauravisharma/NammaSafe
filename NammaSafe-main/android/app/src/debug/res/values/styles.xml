@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme.NoActionBarDebugLaunch" parent="AppTheme.NoActionBarLaunch">
+        <!-- Use the WebView's branded startup screen for Android Studio launches. -->
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>

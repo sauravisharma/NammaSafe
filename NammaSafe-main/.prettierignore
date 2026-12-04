@@ -1,0 +1,8 @@
+src/routeTree.gen.ts
+android/**
+backend/.runtime/**
+dist/**
+.output/**
+playwright-report/**
+test-results/**
+bun.lock
