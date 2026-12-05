@@ -22,7 +22,7 @@ def create_app(settings: Settings | None = None):
         yield
         app.state.engine.dispose()
 
-    app = FastAPI(title="NammaSafe", version="1.0.0", lifespan=lifespan)
+    app = FastAPI(title="NammaSafe", version="1.0.0", lifespan=lifespan,telemetry={"logs":False})
     app.state.settings = settings
     app.state.engine = database(settings.database_url)
     app.state.limiter = RateLimiter()

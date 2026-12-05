@@ -388,6 +388,48 @@
     width: 100%;
     background: var(--card) !important;
   }
+
+/* MapLibre map sizing */
+.ns-maplibre {
+  height: clamp(345px, 57dvh, 580px);
+  width: 100%;
+  background: var(--card);
+}
+
+.ns-city-map-compact .ns-maplibre {
+  height: clamp(260px, 43dvh, 530px);
+}
+
+/* Map loading and error overlay */
+.ns-map-stage > .ns-map-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 400;
+  min-height: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+/* MapLibre attribution */
+.ns-map-stage .maplibregl-ctrl-attrib {
+  color: var(--foreground);
+  background: var(--card);
+  font-size: 10px;
+}
+
+.ns-map-stage .maplibregl-ctrl-attrib a {
+  color: var(--foreground);
+}
+
+/* MapLibre navigation controls */
+.ns-map-stage .maplibregl-ctrl-group {
+  background: var(--card);
+}
+
+.ns-map-stage .maplibregl-ctrl-group button {
+  background-color: var(--card);
+}
+
   .ns-city-map-compact .ns-leaflet {
     height: clamp(260px, 43dvh, 530px);
   }
